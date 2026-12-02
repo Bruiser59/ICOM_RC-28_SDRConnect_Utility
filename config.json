@@ -1,0 +1,112 @@
+{
+  "sdrconnect": {
+    "url": "ws://127.0.0.1:5454",
+    "device": "primary",
+    "reconnect_interval_s": 2.0
+  },
+  "device": {
+    "serial": null,
+    "invert_dial": false,
+    "velocity_cap": 12
+  },
+  "tuning": {
+    "enabled": true,
+    "steps_hz": [
+      10,
+      100,
+      500,
+      1000,
+      2500,
+      5000,
+      9000,
+      10000,
+      12500,
+      25000,
+      100000
+    ],
+    "default_step_hz": 1000,
+    "flush_hz": 25,
+    "fine_factor": 10,
+    "min_hz": 1000,
+    "max_hz": 2000000000,
+    "max_pending_hz": 20000000,
+    "center_offset_hz": 0
+  },
+  "buttons": {
+    "ptt": {
+      "press": "mute_toggle"
+    },
+    "f1": {
+      "press": "step_prev"
+    },
+    "f2": {
+      "press": "step_next"
+    }
+  },
+  "leds": {
+    "enabled": false
+  },
+  "modes": [
+    "LSB",
+    "USB",
+    "CW",
+    "AM",
+    "NFM",
+    "WFM"
+  ],
+  "bands": [
+    {
+      "name": "160m",
+      "hz": 1900000
+    },
+    {
+      "name": "80m",
+      "hz": 3700000
+    },
+    {
+      "name": "60m",
+      "hz": 5350000
+    },
+    {
+      "name": "40m",
+      "hz": 7100000
+    },
+    {
+      "name": "30m",
+      "hz": 10125000
+    },
+    {
+      "name": "20m",
+      "hz": 14200000
+    },
+    {
+      "name": "17m",
+      "hz": 18120000
+    },
+    {
+      "name": "15m",
+      "hz": 21250000
+    },
+    {
+      "name": "12m",
+      "hz": 24940000
+    },
+    {
+      "name": "10m",
+      "hz": 28500000
+    },
+    {
+      "name": "6m",
+      "hz": 50150000
+    },
+    {
+      "name": "2m",
+      "hz": 146520000
+    },
+    {
+      "name": "70cm",
+      "hz": 446000000
+    }
+  ],
+  "status_interval_s": 60
+}
